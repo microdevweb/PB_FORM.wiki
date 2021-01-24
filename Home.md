@@ -1,7 +1,7 @@
 # Documentation
 
 ## Liste of classes.
-* Form
+* [Form](https://github.com/microdevweb/PB_FORM/wiki/Class-Form)
 * Menu
 * MenuTitle
 * MenuTextItem
